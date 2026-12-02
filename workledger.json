@@ -1,19 +1,19 @@
 {
-    "version": "0.65.1",
+    "version": "0.65.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.1/workledger_0.65.1_windows_amd64.zip",
+            "url": "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.2/workledger_0.65.2_windows_amd64.zip",
             "bin": [
                 "workledger.exe"
             ],
-            "hash": "3c6e305ecc04aa0b9641860df70744c484dc20825a0813a396c397c625e7ea6e"
+            "hash": "1316958530d6dae8636de78df6a20f75d1f9e328d14e48cba3c73030101f623d"
         },
         "arm64": {
-            "url": "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.1/workledger_0.65.1_windows_arm64.zip",
+            "url": "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.2/workledger_0.65.2_windows_arm64.zip",
             "bin": [
                 "workledger.exe"
             ],
-            "hash": "4d32de2df32a703b01f9c122932cf29a1aa6bac139e5a973f72431d9d5375b59"
+            "hash": "c9b8fcb000900c95b96f05710e6d2e779baf794cc889feeda1534454d94fac14"
         }
     },
     "homepage": "https://hiveram.com",
