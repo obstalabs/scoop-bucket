@@ -1,21 +1,21 @@
 {
-    "version": "0.50.0",
+    "version": "0.50.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.50.0/neurorouter-pro_0.50.0_windows_amd64.zip",
+            "url": "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.50.1/neurorouter-pro_0.50.1_windows_amd64.zip",
             "bin": [
                 "neurorouter.exe",
                 "nr.exe"
             ],
-            "hash": "c22b9812ca80e2ba1220a232cdba55a1f01d4102c13272edc4e2ce7c4cd1b5f8"
+            "hash": "32c11afdfe635504396e9ef293eb76ff837d20eda737b67f8e143dad1be44434"
         },
         "arm64": {
-            "url": "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.50.0/neurorouter-pro_0.50.0_windows_arm64.zip",
+            "url": "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.50.1/neurorouter-pro_0.50.1_windows_arm64.zip",
             "bin": [
                 "neurorouter.exe",
                 "nr.exe"
             ],
-            "hash": "afbfb4f4a8f3ccf0532559f450f54de65e8f293fd74eec777c72d67e3e4a5d07"
+            "hash": "5ed92305c90253853ddddc9364975717c0679e8cabb1da9f20f26cbe2bebbc68"
         }
     },
     "homepage": "https://neurorouter.dev",
